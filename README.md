@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/srijansil2006/LeetCode-Question/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/srijansil2006/LeetCode-Question/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4256-construct-uniform-parity-array-i) |
 | [4284-smallest-stable-index-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4284-smallest-stable-index-i) |
@@ -82,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/srijansil2006/LeetCode-Question/tree/master/1145-number-of-submatrices-that-sum-to-target) |
+| [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
 | [4284-smallest-stable-index-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/4285-smallest-stable-index-ii) |
 ## Linked List
@@ -148,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/srijansil2006/LeetCode-Question/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
 ## Binary Search
 |  |
 | ------- |
