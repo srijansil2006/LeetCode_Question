@@ -284,6 +284,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
 | [1396-count-servers-that-communicate](https://github.com/srijansil2006/LeetCode-Question/tree/master/1396-count-servers-that-communicate) |
+| [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -292,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
 | [1396-count-servers-that-communicate](https://github.com/srijansil2006/LeetCode-Question/tree/master/1396-count-servers-that-communicate) |
+| [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
@@ -299,12 +301,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
 | [1396-count-servers-that-communicate](https://github.com/srijansil2006/LeetCode-Question/tree/master/1396-count-servers-that-communicate) |
+| [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Graph Theory
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
+| [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Database
 |  |
