@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0951-partition-array-into-disjoint-intervals](https://github.com/srijansil2006/LeetCode-Question/tree/master/0951-partition-array-into-disjoint-intervals) |
 | [0954-maximum-sum-circular-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/0954-maximum-sum-circular-subarray) |
 | [1018-largest-perimeter-triangle](https://github.com/srijansil2006/LeetCode-Question/tree/master/1018-largest-perimeter-triangle) |
+| [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [1130-last-stone-weight-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/1130-last-stone-weight-ii) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/srijansil2006/LeetCode-Question/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1256-rank-transform-of-an-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1256-rank-transform-of-an-array) |
@@ -69,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0041-first-missing-positive](https://github.com/srijansil2006/LeetCode-Question/tree/master/0041-first-missing-positive) |
 | [0139-word-break](https://github.com/srijansil2006/LeetCode-Question/tree/master/0139-word-break) |
 | [0389-find-the-difference](https://github.com/srijansil2006/LeetCode-Question/tree/master/0389-find-the-difference) |
+| [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/srijansil2006/LeetCode-Question/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1256-rank-transform-of-an-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1256-rank-transform-of-an-array) |
 ## Matrix
@@ -308,6 +310,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
+| [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Database
