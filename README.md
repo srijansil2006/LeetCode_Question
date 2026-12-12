@@ -54,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/srijansil2006/LeetCode-Question/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/srijansil2006/LeetCode-Question/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4256-construct-uniform-parity-array-i) |
 | [4284-smallest-stable-index-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4284-smallest-stable-index-i) |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1236-n-th-tribonacci-number](https://github.com/srijansil2006/LeetCode-Question/tree/master/1236-n-th-tribonacci-number) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/srijansil2006/LeetCode-Question/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2050-count-good-numbers](https://github.com/srijansil2006/LeetCode-Question/tree/master/2050-count-good-numbers) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/srijansil2006/LeetCode-Question/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/srijansil2006/LeetCode-Question/tree/master/4147-minimum-cost-to-acquire-required-items) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/srijansil2006/LeetCode-Question/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/srijansil2006/LeetCode-Question/tree/master/4256-construct-uniform-parity-array-i) |
@@ -197,6 +199,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1458-sort-integers-by-the-number-of-1-bits](https://github.com/srijansil2006/LeetCode-Question/tree/master/1458-sort-integers-by-the-number-of-1-bits) |
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/srijansil2006/LeetCode-Question/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/srijansil2006/LeetCode-Question/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/srijansil2006/LeetCode-Question/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Counting
 |  |
@@ -270,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1018-largest-perimeter-triangle](https://github.com/srijansil2006/LeetCode-Question/tree/master/1018-largest-perimeter-triangle) |
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/srijansil2006/LeetCode-Question/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/srijansil2006/LeetCode-Question/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/srijansil2006/LeetCode-Question/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Trie
 |  |
