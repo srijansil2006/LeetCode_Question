@@ -150,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0115-distinct-subsequences](https://github.com/srijansil2006/LeetCode-Question/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/srijansil2006/LeetCode-Question/tree/master/0139-word-break) |
 | [0389-find-the-difference](https://github.com/srijansil2006/LeetCode-Question/tree/master/0389-find-the-difference) |
+| [1954-replace-all-digits-with-characters](https://github.com/srijansil2006/LeetCode-Question/tree/master/1954-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
