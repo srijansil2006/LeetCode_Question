@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/srijansil2006/LeetCode-Question/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1256-rank-transform-of-an-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1256-rank-transform-of-an-array) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Matrix
 |  |
@@ -153,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0139-word-break](https://github.com/srijansil2006/LeetCode-Question/tree/master/0139-word-break) |
 | [0389-find-the-difference](https://github.com/srijansil2006/LeetCode-Question/tree/master/0389-find-the-difference) |
 | [1954-replace-all-digits-with-characters](https://github.com/srijansil2006/LeetCode-Question/tree/master/1954-replace-all-digits-with-characters) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Sliding Window
 |  |
@@ -210,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/srijansil2006/LeetCode-Question/tree/master/1396-count-servers-that-communicate) |
 | [1458-sort-integers-by-the-number-of-1-bits](https://github.com/srijansil2006/LeetCode-Question/tree/master/1458-sort-integers-by-the-number-of-1-bits) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 ## Backtracking
 |  |
 | ------- |
@@ -267,6 +270,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1013-fibonacci-number](https://github.com/srijansil2006/LeetCode-Question/tree/master/1013-fibonacci-number) |
 | [1130-last-stone-weight-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/1130-last-stone-weight-ii) |
 | [1236-n-th-tribonacci-number](https://github.com/srijansil2006/LeetCode-Question/tree/master/1236-n-th-tribonacci-number) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 ## Greedy
 |  |
 | ------- |
@@ -325,6 +329,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
 | [0820-find-eventual-safe-states](https://github.com/srijansil2006/LeetCode-Question/tree/master/0820-find-eventual-safe-states) |
 | [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
@@ -404,6 +409,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0139-word-break](https://github.com/srijansil2006/LeetCode-Question/tree/master/0139-word-break) |
 | [1013-fibonacci-number](https://github.com/srijansil2006/LeetCode-Question/tree/master/1013-fibonacci-number) |
 | [1236-n-th-tribonacci-number](https://github.com/srijansil2006/LeetCode-Question/tree/master/1236-n-th-tribonacci-number) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -413,6 +419,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0210-course-schedule-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0210-course-schedule-ii) |
 | [0820-find-eventual-safe-states](https://github.com/srijansil2006/LeetCode-Question/tree/master/0820-find-eventual-safe-states) |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Kosaraju's Algorithm
 |  |
@@ -425,5 +432,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 <!---LeetCode Topics End-->
