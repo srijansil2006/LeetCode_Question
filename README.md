@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1839-decode-xored-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1839-decode-xored-array) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/srijansil2006/LeetCode-Question/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/srijansil2006/LeetCode-Question/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
@@ -74,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [1145-number-of-submatrices-that-sum-to-target](https://github.com/srijansil2006/LeetCode-Question/tree/master/1145-number-of-submatrices-that-sum-to-target) |
 | [1256-rank-transform-of-an-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1256-rank-transform-of-an-array) |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Matrix
 |  |
 | ------- |
@@ -151,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0139-word-break](https://github.com/srijansil2006/LeetCode-Question/tree/master/0139-word-break) |
 | [0389-find-the-difference](https://github.com/srijansil2006/LeetCode-Question/tree/master/0389-find-the-difference) |
 | [1954-replace-all-digits-with-characters](https://github.com/srijansil2006/LeetCode-Question/tree/master/1954-replace-all-digits-with-characters) |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Sliding Window
 |  |
 | ------- |
@@ -323,6 +326,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0820-find-eventual-safe-states](https://github.com/srijansil2006/LeetCode-Question/tree/master/0820-find-eventual-safe-states) |
 | [1039-find-the-town-judge](https://github.com/srijansil2006/LeetCode-Question/tree/master/1039-find-the-town-judge) |
 | [2121-find-if-path-exists-in-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/2121-find-if-path-exists-in-graph) |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2793-count-the-number-of-complete-components](https://github.com/srijansil2006/LeetCode-Question/tree/master/2793-count-the-number-of-complete-components) |
 ## Database
 |  |
@@ -409,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0210-course-schedule-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0210-course-schedule-ii) |
 | [0820-find-eventual-safe-states](https://github.com/srijansil2006/LeetCode-Question/tree/master/0820-find-eventual-safe-states) |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -417,4 +422,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0820-find-eventual-safe-states](https://github.com/srijansil2006/LeetCode-Question/tree/master/0820-find-eventual-safe-states) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 <!---LeetCode Topics End-->
