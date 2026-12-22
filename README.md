@@ -295,6 +295,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/srijansil2006/LeetCode-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0210-course-schedule-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0685-redundant-connection-ii) |
@@ -306,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srijansil2006/LeetCode-Question/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/srijansil2006/LeetCode-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0210-course-schedule-ii](https://github.com/srijansil2006/LeetCode-Question/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/srijansil2006/LeetCode-Question/tree/master/0322-coin-change) |
 | [0684-redundant-connection](https://github.com/srijansil2006/LeetCode-Question/tree/master/0684-redundant-connection) |
@@ -439,8 +441,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srijansil2006/LeetCode-Question/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/srijansil2006/LeetCode-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srijansil2006/LeetCode-Question/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/srijansil2006/LeetCode-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
