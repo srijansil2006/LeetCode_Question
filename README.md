@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1993-sum-of-all-subset-xor-totals](https://github.com/srijansil2006/LeetCode-Question/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/srijansil2006/LeetCode-Question/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
+| [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/srijansil2006/LeetCode-Question/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2387-partition-array-such-that-maximum-difference-is-k](https://github.com/srijansil2006/LeetCode-Question/tree/master/2387-partition-array-such-that-maximum-difference-is-k) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3644-minimum-positive-sum-subarray](https://github.com/srijansil2006/LeetCode-Question/tree/master/3644-minimum-positive-sum-subarray) |
@@ -77,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1256-rank-transform-of-an-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1256-rank-transform-of-an-array) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/srijansil2006/LeetCode-Question/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
+| [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/srijansil2006/LeetCode-Question/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 ## Matrix
 |  |
 | ------- |
@@ -194,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1458-sort-integers-by-the-number-of-1-bits](https://github.com/srijansil2006/LeetCode-Question/tree/master/1458-sort-integers-by-the-number-of-1-bits) |
 | [1839-decode-xored-array](https://github.com/srijansil2006/LeetCode-Question/tree/master/1839-decode-xored-array) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/srijansil2006/LeetCode-Question/tree/master/1993-sum-of-all-subset-xor-totals) |
+| [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/srijansil2006/LeetCode-Question/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 ## Sorting
 |  |
 | ------- |
@@ -215,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1396-count-servers-that-communicate](https://github.com/srijansil2006/LeetCode-Question/tree/master/1396-count-servers-that-communicate) |
 | [1458-sort-integers-by-the-number-of-1-bits](https://github.com/srijansil2006/LeetCode-Question/tree/master/1458-sort-integers-by-the-number-of-1-bits) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/srijansil2006/LeetCode-Question/tree/master/1986-largest-color-value-in-a-directed-graph) |
+| [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/srijansil2006/LeetCode-Question/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 ## Backtracking
 |  |
 | ------- |
